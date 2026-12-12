@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "ROCAFF",
+    "slug": "rocaff",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [["expo-location", {"locationWhenInUsePermission": "ROCAFF, en yakın şubeyi göstermek için konumunuzu kullanır."}]],
+    "ios": {"supportsTablet": true},
+    "web": {"bundler": "metro"}
+  }
+}
