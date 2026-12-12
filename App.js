@@ -169,7 +169,6 @@ function CoffeeCard({item, progress, spacing, index, width, rating, onOpen}) {
 
   return <Animated.View style={[s.heroWrap,{width,transform:[{scale:motion([0.87,1,0.87])},{translateY:motion([16,0,16])}]}]}>
     <View style={[s.hero,{backgroundColor:palette[index%palette.length]}]}>
-      <View style={s.heroArch}/>
       <Pressable accessibilityRole="button" accessibilityLabel={`${item.name} kartını çevir, ${flipped ? 'fincanı' : 'kapaksız paket bardağı'} göster`}
         onPress={flip} style={s.heroPhotos}>
         <Animated.View pointerEvents="none" style={[s.heroArtwork,{transform:[{translateX:motion([31,0,-31])},{scale:motion([0.76,1,0.76])}]}]}>
@@ -321,8 +320,8 @@ function Extra({label,price,selected,onPress}) {
 
 function StoryModal({index, onSelect, onClose, onOpen}) {
   const {width,height} = useWindowDimensions();
-  const frameHeight = Math.min(height*0.72, 720, (width-24)*19/6);
-  const frameWidth = frameHeight*6/19;
+  const frameHeight = Math.min(height*0.72, 720, (width-24)*16/9);
+  const frameWidth = frameHeight*9/16;
   const carousel = useRef(null);
   const initialOffset = useRef({x:index*width,y:0}).current;
   const dragIndex = useRef(index);
