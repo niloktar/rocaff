@@ -22,3 +22,13 @@ Bilgisayar ve telefon aynı ağa bağlıyken terminaldeki QR kodunu aç. Expo Go
 - Bir arkadaşın davet kodunla aynı cihazda yeni hesap açtığında hesabın 100 Ro-Coin kazanır.
 
 Uygulama yerel prototiptir. Hesaplar, yorumlar, sipariş geçmişi, puanlar ve rezervasyonlar AsyncStorage'da saklanır. Şubeler, puanları, etkinlik tarihleri ve fiyatlar örnek verilerdir. Gerçek sipariş iletimi, ödeme, sunucu tabanlı kimlik doğrulama ve cihazlar arası davet üretim entegrasyonu gerektirir.
+
+## GitHub Pages
+
+Web sürümü `https://niloktar.github.io/rocaff/` adresinden, `gh-pages` dalının kökünden yayınlanır. Yayın için web çıktısını şu komutla üret:
+
+```sh
+ROCAFF_WEB_BASE_URL=/rocaff npx expo export --platform web
+```
+
+Çıktıyı `gh-pages` dalının köküne yerleştir ve `.nojekyll` dosyasını koru.
