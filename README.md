@@ -25,10 +25,8 @@ Uygulama yerel prototiptir. Hesaplar, yorumlar, sipariş geçmişi, puanlar ve r
 
 ## GitHub Pages
 
-Web sürümü `https://niloktar.github.io/rocaff/` adresinden, `gh-pages` dalının kökünden yayınlanır. Yayın için web çıktısını şu komutla üret:
+Web sürümü `https://niloktar.github.io/rocaff/` adresinden yayınlanır. GitHub Actions, `main` dalına gönderilen değişikliklerde web paketini yeniden üretir. Aynı çıktıyı yerelde üretmek için:
 
 ```sh
 ROCAFF_WEB_BASE_URL=/rocaff npx expo export --platform web
 ```
-
-Çıktıyı `gh-pages` dalının köküne yerleştir ve `.nojekyll` dosyasını koru.
